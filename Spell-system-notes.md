@@ -30,6 +30,6 @@ Rock spell
  * size = number of d's (small, medium, large)
  * charge time (0 - 100%), determines distance and impact damage.
  * small rock goes further than big rock, does less earth damage
- * time between charge and impact seems constant.
+ * time between charge and impact seems constant, about 250ms.
  * small overcharge moment, after that rock fires + knockback
  * speed seems constant

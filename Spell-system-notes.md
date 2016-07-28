@@ -1,6 +1,6 @@
 queue to Spell translation:
 -------------------------------
-_In case of ambiguity, the first applicable counts._
+_In case of ambiguity, the first applicable spell counts._
 
 * middle click:
     + spell contains e?

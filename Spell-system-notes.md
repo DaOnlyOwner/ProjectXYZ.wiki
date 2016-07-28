@@ -4,13 +4,14 @@ queue to Spell translation:
 * middle click:
     + spell contains e?
         - additional elements? **ward**
-        - otherwise: **shield**
+        - otherwise: **dome shield**
     + spell contains d? **earthquake**
     + spell contains a? **lightning AoE**
     + spell contains q and r? **AoE (shards)**
     + otherwise: **AoE**
 * right click:
-    + spell contains e?
+    + spell contains e? **front shield**
+        - no additional element: 
         - spell contains d? **wall**
         - spell contains a? **lightning storm**
         - elements q and r? **ice push**
@@ -21,3 +22,10 @@ queue to Spell translation:
     + spell contains q and r? **shards**
     + spell contains s or w? **beam**
     + otherwise: **spray**
+
+Rock spell
+==========
+ * two additional elements, with additional AoE.
+ * size = number of d's (small, medium, large)
+ * charge time (0 - 100%), determines distance.
+ * small rock goes further than big rock

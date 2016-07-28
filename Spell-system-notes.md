@@ -24,8 +24,10 @@ queue to Spell translation:
     + otherwise: **spray**
 
 Rock spell
-==========
- * two additional elements, with additional AoE.
+----------
+ * upto two additional elements, with additional AoE.
  * size = number of d's (small, medium, large)
- * charge time (0 - 100%), determines distance.
- * small rock goes further than big rock
+ * charge time (0 - 100%), determines distance and impact damage.
+ * small rock goes further than big rock, does less earth damage
+ * time between charge and impact is constant.
+ * small overcharge moment, after that rock fires + knockback

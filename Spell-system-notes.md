@@ -8,7 +8,6 @@ queue to Spell translation:
     + spell contains d? **earthquake**
     + spell contains a? **lightning AoE**
     + spell contains q and r? **AoE (shards)**
-    + spell contains s or w? **AoE**
     + otherwise: **AoE**
 * right click:
     + spell contains e?
@@ -16,7 +15,7 @@ queue to Spell translation:
         - spell contains a? **lightning storm**
         - elements q and r? **ice push**
         - spell contains s or w? **mines**
-	- otherwise: **elemental storm**
+        - otherwise: **elemental storm**
     + spell contains d? **rock**
     + spell contains a? **lightning**
     + spell contains q and r? **shards**

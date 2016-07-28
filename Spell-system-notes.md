@@ -10,8 +10,8 @@ queue to Spell translation:
     + spell contains q and r? **AoE (shards)**
     + otherwise: **AoE**
 * right click:
-    + spell contains e? **front shield**
-        - no additional element: 
+    + spell contains e?
+        - no additional element: **front shield**
         - spell contains d? **wall**
         - spell contains a? **lightning storm**
         - elements q and r? **ice push**

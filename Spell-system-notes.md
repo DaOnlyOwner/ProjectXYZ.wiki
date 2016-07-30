@@ -11,6 +11,7 @@ spell system constants
    * `MEDIUM_ROCK_DIST`: max distance for a medium rock
    * `LARGE_ROCK_DIST`: max distance for a large rock
    * `ROCK_FALL_TIME`: time it takes for a rock to hit ground
+   * `ROCK_HEIGHT`: initial height of the rock
 
 queue to Spell translation:
 -------------------------------
@@ -44,3 +45,7 @@ Rock spell
  * size = number of d's (small, medium, large)
  * If the `FULL_CHARGE_TIME` + `EXTRA_CHARGE_TIME` is exceeded, the player is knocked back.
  * horizontal speed is determined by distance.
+ * we may need minimal charge for rock
+ * movement formula's:
+      - `horizontal_pos(t) = starting_pos + (charge/max_charge) * (t/ROCK_FALL_TIME) * max_rock_dist * normalized_direction_vector`
+      - `vertical_pos(t) = height - (t/ROCK_FALL_TIME)^2`

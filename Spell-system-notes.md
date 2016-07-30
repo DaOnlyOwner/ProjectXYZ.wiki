@@ -1,3 +1,12 @@
+spell system constants
+-----------------------
+   * __MAX_CHARGE_TIME__: time until 100% charged for _rocks_ and _shards_
+   * __EXTRA_CHARGE_TIME__: extra charge time until knockout (charge indicator becomes red).
+   * __SMALL_ROCK_DIST__: max distance for a small rock
+   * __MEDIUM_ROCK_DIST__: max distance for a medium rock
+   * __LARGE_ROCK_DIST__: max distance for a large rock
+   * __ROCK_FALL_TIME__: time it takes for a rock to hit ground
+
 queue to Spell translation:
 -------------------------------
 _In case of ambiguity, the first applicable spell counts._

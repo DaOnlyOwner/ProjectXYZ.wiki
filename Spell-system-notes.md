@@ -5,7 +5,7 @@ Spells are a subclass of [`AActor`](https://docs.unrealengine.com/latest/INT/API
 
 spell system constants
 -----------------------
-   * `MAX_CHARGE_TIME`: time until 100% charged for _rocks_ and _shards_
+   * `FULL_CHARGE_TIME`: time until 100% charged for _rocks_ and _shards_
    * `EXTRA_CHARGE_TIME`: extra charge time until knockout (charge indicator becomes red).
    * `SMALL_ROCK_DIST`: max distance for a small rock
    * `MEDIUM_ROCK_DIST`: max distance for a medium rock
@@ -42,5 +42,5 @@ Rock spell
 ----------
  * upto two additional elements, with additional AoE.
  * size = number of d's (small, medium, large)
- * If the `MAX_CHARGE_TIME` + `EXTRA_CHARGE_TIME` is exceeded, the player is knocked back.
+ * If the `FULL_CHARGE_TIME` + `EXTRA_CHARGE_TIME` is exceeded, the player is knocked back.
  * horizontal speed is determined by distance.

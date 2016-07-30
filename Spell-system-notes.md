@@ -1,6 +1,7 @@
 Spellsystem diagram
 --------------------
-![Daonlyowner's spell system](https://files.slack.com/files-pri/T18MWH9DG-F1E6THCCU/spellsystem.png)
+
+[Daonlyowner's spell system diagram](https://files.slack.com/files-pri/T18MWH9DG-F1E6THCCU/spellsystem.png)
 
 Spells are a subclass of [`AActor`](https://docs.unrealengine.com/latest/INT/API/Runtime/Engine/GameFramework/AActor/index.html).  See [Components and Collisions](https://docs.unrealengine.com/latest/INT/Programming/Tutorials/Components/index.html) for information about interaction with the gameworld
 (particle effects, movement, collisions, etc...).

@@ -41,11 +41,9 @@ _In case of ambiguity, the first applicable spell counts._
 
 Rock spell
 ----------
- * upto two additional elements, with additional AoE.
+ * upto two additional elements, does additional AoE at impact.
  * size = number of d's (small, medium, large)
  * If the `FULL_CHARGE_TIME` + `EXTRA_CHARGE_TIME` is exceeded, the player is knocked back.
- * horizontal speed is determined by distance.
- * we may need minimal charge for rock
  * movement formula's:
       - `horizontal_pos(t) = starting_pos + (charge/max_charge) * (t/ROCK_FALL_TIME) * max_rock_dist * normalized_direction_vector`
       - `vertical_pos(t) = height - (t/ROCK_FALL_TIME)^2`

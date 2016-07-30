@@ -1,4 +1,4 @@
-Spells are a subclass of [`APawn`](https://docs.unrealengine.com/latest/INT/API/Runtime/Engine/GameFramework/APawn/index.html).  See [Components and Collisions](https://docs.unrealengine.com/latest/INT/Programming/Tutorials/Components/index.html) for information about interaction with the gameworld
+Spells are a subclass of [`AActor`](https://docs.unrealengine.com/latest/INT/API/Runtime/Engine/GameFramework/AActor/index.html).  See [Components and Collisions](https://docs.unrealengine.com/latest/INT/Programming/Tutorials/Components/index.html) for information about interaction with the gameworld
 (particle effects, movement, collisions, etc...).
 
 spell system constants

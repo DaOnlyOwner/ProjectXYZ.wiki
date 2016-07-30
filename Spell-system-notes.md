@@ -1,11 +1,14 @@
+Spells are a subclass of `APawn`.  See [Components and Collisions](https://docs.unrealengine.com/latest/INT/Programming/Tutorials/Components/index.html) for information about interaction with the gameworld
+(particle effects, movement, collisions, etc...).
+
 spell system constants
 -----------------------
-   * __MAX_CHARGE_TIME__: time until 100% charged for _rocks_ and _shards_
-   * __EXTRA_CHARGE_TIME__: extra charge time until knockout (charge indicator becomes red).
-   * __SMALL_ROCK_DIST__: max distance for a small rock
-   * __MEDIUM_ROCK_DIST__: max distance for a medium rock
-   * __LARGE_ROCK_DIST__: max distance for a large rock
-   * __ROCK_FALL_TIME__: time it takes for a rock to hit ground
+   * `MAX_CHARGE_TIME`: time until 100% charged for _rocks_ and _shards_
+   * `EXTRA_CHARGE_TIME`: extra charge time until knockout (charge indicator becomes red).
+   * `SMALL_ROCK_DIST`: max distance for a small rock
+   * `MEDIUM_ROCK_DIST`: max distance for a medium rock
+   * `LARGE_ROCK_DIST`: max distance for a large rock
+   * `ROCK_FALL_TIME`: time it takes for a rock to hit ground
 
 queue to Spell translation:
 -------------------------------
@@ -37,8 +40,5 @@ Rock spell
 ----------
  * upto two additional elements, with additional AoE.
  * size = number of d's (small, medium, large)
- * charge time (0 - 100%), determines distance and impact damage.
- * small rock goes further than big rock, does less earth damage
- * time between charge and impact seems constant, about 250ms.
- * small overcharge moment, after that rock fires + knockback
- * speed seems constant
+ * If the `MAX_CHARGE_TIME` + `EXTRA_CHARGE_TIME` is exceeded, the player is knocked back.
+ * horizontal speed is constant.

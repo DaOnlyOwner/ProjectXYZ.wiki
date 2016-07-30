@@ -1,4 +1,4 @@
-Spells are a subclass of `APawn`.  See [Components and Collisions](https://docs.unrealengine.com/latest/INT/Programming/Tutorials/Components/index.html) for information about interaction with the gameworld
+Spells are a subclass of [`APawn`](https://docs.unrealengine.com/latest/INT/API/Runtime/Engine/GameFramework/APawn/index.html).  See [Components and Collisions](https://docs.unrealengine.com/latest/INT/Programming/Tutorials/Components/index.html) for information about interaction with the gameworld
 (particle effects, movement, collisions, etc...).
 
 spell system constants
@@ -41,4 +41,4 @@ Rock spell
  * upto two additional elements, with additional AoE.
  * size = number of d's (small, medium, large)
  * If the `MAX_CHARGE_TIME` + `EXTRA_CHARGE_TIME` is exceeded, the player is knocked back.
- * horizontal speed is constant.
+ * horizontal speed is determined by distance.

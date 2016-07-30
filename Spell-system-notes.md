@@ -46,4 +46,4 @@ Rock spell
  * If the `FULL_CHARGE_TIME` + `EXTRA_CHARGE_TIME` is exceeded, the player is knocked back, and the rock is fired (unlike shards).
  * movement formula's:
       - `horizontal_pos(t) = starting_pos + (charge/max_charge) * (t/ROCK_FALL_TIME) * max_rock_dist * normalized_direction_vector`
-      - `vertical_pos(t) = height - (t/ROCK_FALL_TIME)^2`
+      - `vertical_pos(t) = height * (1 - (t/ROCK_FALL_TIME)^2))`

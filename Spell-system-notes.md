@@ -15,6 +15,34 @@ spell system constants
 
 queue to Spell translation:
 -------------------------------
+ * water and fire are combined into a new element steam ('T')
+ * water and cold are combined into a new element ice ('I')
+ * elements are ranked in the following order: 
+   E D A I S W T R F Q
+ * element queue is sorted
+ * if selfcast '!' is prepended
+ * wards (!eXX) and healing ('w) are handled outside this function
+
+spells are looked up in a dictionary:
+ * "!E": dome shield
+ * "!D": earthquake
+ * "!A": lightning AoE
+ * "!I": shards
+ * "!S", "!T", "!R", "!F", "!Q":  AoE
+ * "E": shield
+ * "ED": wall
+ * "EA": lightning storm
+ * "EI": ice push
+ * "ES", "EW": mines
+ * "ET", "ER", "EF", "EQ": AoE
+ * "D": rock
+ * "A": lightning
+ * "S", "W": beam
+ * "T", "R", "F", "Q": spray
+
+kuribas' alternative proposition
+---------------------------------
+
 _In case of ambiguity, the first applicable spell counts._
 
 * middle click:

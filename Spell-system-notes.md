@@ -20,7 +20,7 @@ queue to Spell translation:
  * elements are ranked in the following order: 
    E D A I S W T R F Q
  * element queue is sorted
- * if selfcast '!' is prepended
+ * when selfcasting '!' is prepended
  * wards (!eXX) and healing ('w) are handled outside this function
 
 spells are looked up in a dictionary:

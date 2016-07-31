@@ -21,7 +21,7 @@ queue to Spell translation:
    E D A I S W T R F Q
  * element queue is sorted
  * when selfcasting '!' is prepended
- * wards (!eXX) and healing ('w) are handled outside this function
+ * wards (!EXX) and healing ('W') are handled outside this function
 
 spells are looked up in a dictionary:
  * "!E": dome shield
@@ -45,7 +45,7 @@ kuribas' alternative proposition
 
 _In case of ambiguity, the first applicable spell counts._
 
-* middle click:
+* selfcasting:
     + spell contains e?
         - additional elements? **ward**
         - otherwise: **dome shield**
@@ -53,7 +53,7 @@ _In case of ambiguity, the first applicable spell counts._
     + spell contains a? **lightning AoE**
     + spell contains q and r? **AoE (shards)**
     + otherwise: **AoE**
-* right click:
+* normal casting
     + spell contains e?
         - no additional element: **front shield**
         - spell contains d? **wall**

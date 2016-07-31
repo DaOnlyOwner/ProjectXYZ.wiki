@@ -33,7 +33,7 @@ spells are looked up in a dictionary:
  * "EA": lightning storm
  * "EI": ice push
  * "ES", "EW": mines
- * "ET", "ER", "EF", "EQ": AoE
+ * "ET", "ER", "EF", "EQ": Storm
  * "D": rock
  * "A": lightning
  * "S", "W": beam

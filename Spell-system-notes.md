@@ -27,8 +27,7 @@ spells are looked up in a dictionary:
  * "!E": dome shield
  * "!D": earthquake
  * "!A": lightning AoE
- * "!I": shards
- * "!S", "!T", "!R", "!F", "!Q":  AoE
+ * "!I", "!S", "!T", "!R", "!F", "!Q":  AoE
  * "E": shield
  * "ED": wall
  * "EA": lightning storm

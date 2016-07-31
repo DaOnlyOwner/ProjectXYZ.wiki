@@ -21,7 +21,7 @@ queue to Spell translation:
    E D A I S W T R F Q
  * element queue is sorted
  * when selfcasting '!' is prepended
- * wards (!EXX) and healing ('W') are handled outside this function
+ * wards (!EXX) and healing ('!W') are handled outside this function
 
 spells are looked up in a dictionary:
  * "!E": dome shield

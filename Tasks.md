@@ -4,3 +4,4 @@
 
 # Implement features
 1. Write movement code & logic for RockSpell (already networked): **DaOnlyOwner**
+2. Aplly slowdonw based on the amount of Elements in the Queue. **Nobody assigned**

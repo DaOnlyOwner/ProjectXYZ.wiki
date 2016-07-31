@@ -1,0 +1,1 @@
+1. Only one Camera for the Player Controller and not for each pawn.
